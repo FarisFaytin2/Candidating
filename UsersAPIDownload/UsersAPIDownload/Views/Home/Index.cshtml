@@ -1,0 +1,122 @@
+﻿@model List<UsersAPIDownload.Models.UserViewModel>
+
+<div class="container mt-4">
+
+    <h1 class="mb-4">Users</h1>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            @TempData["Success"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+    @if (Model == null || Model.Count == 0)
+    {
+        <a class="btn btn-primary" href="@Url.Action("LoadData")">Load Data from API</a>
+        <hr />
+        <p>No data loaded yet.</p>
+        return;
+    }
+
+    <form method="post" asp-action="SaveAll">
+        @Html.AntiForgeryToken()
+
+        <table class="table table-bordered table-striped align-middle">
+            <thead class="table-dark">
+                <tr>
+                    <th>Name</th>
+                    <th>Username</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Website</th>
+
+                    <th>Street</th>
+                    <th>Suite</th>
+                    <th>City</th>
+                    <th>Zipcode</th>
+                    <th>Lat</th>
+                    <th>Lng</th>
+
+                    <th>Password *</th>
+                    <th>Note</th>
+                    <th>Is Active</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @for (int i = 0; i < Model.Count; i++)
+                {
+                    <tr>
+                        @Html.Hidden($"[{i}].ApiId", Model[i].ApiId)
+                        @Html.Hidden($"[{i}].Name", Model[i].Name)
+                        @Html.Hidden($"[{i}].Username", Model[i].Username)
+                        @Html.Hidden($"[{i}].Email", Model[i].Email)
+                        @Html.Hidden($"[{i}].Phone", Model[i].Phone)
+                        @Html.Hidden($"[{i}].Website", Model[i].Website)
+
+                        @Html.Hidden($"[{i}].Street", Model[i].Street)
+                        @Html.Hidden($"[{i}].Suite", Model[i].Suite)
+                        @Html.Hidden($"[{i}].City", Model[i].City)
+                        @Html.Hidden($"[{i}].Zipcode", Model[i].Zipcode)
+                        @Html.Hidden($"[{i}].Lat", Model[i].Lat)
+                        @Html.Hidden($"[{i}].Lng", Model[i].Lng)
+
+                        <td>@Model[i].Name</td>
+                        <td>@Model[i].Username</td>
+                        <td>@Model[i].Email</td>
+                        <td>@Model[i].Phone</td>
+                        <td>@Model[i].Website</td>
+
+                        <td>@Model[i].Street</td>
+                        <td>@Model[i].Suite</td>
+                        <td>@Model[i].City</td>
+                        <td>@Model[i].Zipcode</td>
+                        <td>@Model[i].Lat</td>
+                        <td>@Model[i].Lng</td>
+
+                        <td>
+                            <input name="[@i].Password"
+                                   class="form-control"
+                                   style="width:200px"
+                                   value="@Model[i].Password"/>
+                            <span class="text-danger">
+                                @Html.ValidationMessage($"[{i}].Password")
+                            </span>
+                        </td>
+
+                        <td>
+                            <input name="[@i].Note"
+                                   class="form-control"
+                                   style="width:200px"
+                                   value="@Model[i].Note" />
+                            <span class="text-danger">
+                                @Html.ValidationMessage($"[{i}].Note")
+                            </span>
+                        </td>
+
+                        <td class="text-center">
+                            <input type="checkbox"
+                                   name="[@i].IsActive"
+                                   value="true"
+                            @(Model[i].IsActive ? "checked" : "") />
+                            <input type="hidden" name="[@i].IsActive" value="false" />
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        <button type="submit" class="btn btn-success mt-3">Save All</button>
+    </form>
+
+    <hr />
+
+    <a class="btn btn-secondary" href="@Url.Action("LoadData")">Reload from API</a>
+</div>
