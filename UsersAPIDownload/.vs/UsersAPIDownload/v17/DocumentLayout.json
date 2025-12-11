@@ -1,0 +1,313 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\models\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\models\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\migrations\\20251209140935_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\migrations\\20251209140935_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|c:\\users\\admin\\source\\repos\\api exercise 1\\usersapidownload\\usersapidownload\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF365DA5-CF03-4ADA-B2FA-31175D0D48F6}|UsersAPIDownload\\UsersAPIDownload.csproj|solutionrelative:usersapidownload\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 295,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Models\\User.cs",
+              "RelativeToolTip": "UsersAPIDownload\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:07:37.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Models\\Address.cs",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Models\\Address.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Models\\Address.cs",
+              "RelativeToolTip": "UsersAPIDownload\\Models\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:07:51.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Models\\UserViewModel.cs",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Models\\UserViewModel.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Models\\UserViewModel.cs",
+              "RelativeToolTip": "UsersAPIDownload\\Models\\UserViewModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wBgAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:11:37.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "UsersAPIDownload\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:17:28.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "UsersAPIDownload\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAowH0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:13:56.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "UsersAPIDownload\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T12:55:41.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "UsersAPIDownload\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T15:14:05.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "UsersAPIDownload\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T15:14:17.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "UsersAPIDownload\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAgwH0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:26:51.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "UsersAPIDownload\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:03:00.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\appsettings.json",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\appsettings.json",
+              "RelativeToolTip": "UsersAPIDownload\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T12:57:46.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "UsersAPIDownload\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T14:09:46.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20251209140935_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Migrations\\20251209140935_InitialCreate.cs",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Migrations\\20251209140935_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Migrations\\20251209140935_InitialCreate.cs",
+              "RelativeToolTip": "UsersAPIDownload\\Migrations\\20251209140935_InitialCreate.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T14:09:47.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "UsersAPIDownload\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T15:14:35.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "UsersAPIDownload\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:17:00.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "UsersAPIDownload\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T15:13:59.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "UsersAPIDownload\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T15:13:58.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Program.cs",
+              "RelativeDocumentMoniker": "UsersAPIDownload\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\API exercise 1\\UsersAPIDownload\\UsersAPIDownload\\Program.cs",
+              "RelativeToolTip": "UsersAPIDownload\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:58:17.122Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
