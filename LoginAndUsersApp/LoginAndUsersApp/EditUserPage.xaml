@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:LoginAndUsersApp.ViewModels"
+             x:Class="LoginAndUsersApp.EditUserPage"
+             Title="EditUserPage">
+
+    <StackLayout Padding="20" Spacing="15">
+        <Entry Placeholder="Name" Text="{Binding User.Name}"/>
+        <Entry Placeholder="Username" Text="{Binding User.Username}"/>
+        <Entry Placeholder="Phone" Text="{Binding User.Phone}"/>
+        <Entry Placeholder="Email" Text="{Binding User.Email}"/>
+        <StackLayout Orientation="Horizontal" Spacing="10">
+            <Label Text="Is Active"/>
+            <Switch IsToggled="{Binding User.IsActive}"/>
+        </StackLayout>
+        <Button Text="Save" Command="{Binding SaveCommand}"/>
+        <Label TextColor="Red" Text="{Binding ErrorMessage}" />
+        <Label TextColor="Green" Text="{Binding SuccessMessage}" />
+    </StackLayout>
+</ContentPage>

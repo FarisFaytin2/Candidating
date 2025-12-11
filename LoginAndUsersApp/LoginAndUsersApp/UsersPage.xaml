@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:LoginAndUsersApp.ViewModels"
+             x:Class="LoginAndUsersApp.UsersPage"
+             Title="UsersPage">
+    <ScrollView>
+        <StackLayout>
+        <Label Text="{Binding ErrorMessage}" TextColor="Red" IsVisible="{Binding IsErrorVisible}" />
+        <Button Text="Add User" Command="{Binding AddUserCommand}" Margin="10"/>
+        <Button Text="Refresh" Command="{Binding LoadUsersCommand}" Margin="10" />
+        <CollectionView ItemsSource="{Binding Users}" SelectionMode="Single"
+                        SelectedItem="{Binding SelectedUser, Mode=TwoWay}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Padding="10" ColumnDefinitions="*,*,*,*,Auto">
+                        <Label Text="{Binding Name}" />
+                        <Label Text="{Binding Username}" Grid.Column="1"/>
+                        <Label Text="{Binding Phone}" Grid.Column="2"/>
+                        <Label Text="{Binding Email}" Grid.Column="3"/>
+                        <Switch IsToggled="{Binding IsActive}" IsEnabled="False" Grid.Column="4"/>
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </StackLayout>
+    </ScrollView>
+</ContentPage>
